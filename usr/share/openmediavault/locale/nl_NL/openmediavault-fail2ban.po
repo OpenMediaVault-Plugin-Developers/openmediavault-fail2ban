@@ -51,7 +51,7 @@ msgstr ""
 "scheidingsteken bij meerdere IP's."
 
 msgid "Chain"
-msgstr ""
+msgstr "Keten"
 
 msgid "Create"
 msgstr "Aanmaken"
@@ -128,7 +128,7 @@ msgstr ""
 "adres activeren."
 
 msgid "Only letters, digits, '-' and '_' are allowed (max. 28 characters)."
-msgstr ""
+msgstr "Alleen letters, cijfers, '-' en '_' zijn toegestaan (max. 28 tekens)."
 
 msgid "Port"
 msgstr "Poort"
@@ -151,6 +151,10 @@ msgid ""
 "chain (INPUT). Use DOCKER-USER for ports published by Docker containers. "
 "Port must then be the container port, not the host port."
 msgstr ""
+"De iptables-keten waaraan de verbodregel wordt toegevoegd. Laat leeg om de "
+"standaardketen (INPUT) te gebruiken. Gebruik DOCKER-USER voor poorten die "
+"door Docker-containers zijn gepubliceerd. De poort moet dan de "
+"containerpoort zijn, niet de hostpoort."
 
 msgid ""
 "The log file to be scanned by the filter.  Leave blank to scan systemd."

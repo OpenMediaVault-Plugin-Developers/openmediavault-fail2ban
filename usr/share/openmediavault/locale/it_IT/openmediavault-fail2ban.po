@@ -52,7 +52,7 @@ msgstr ""
 "spazio per più IP."
 
 msgid "Chain"
-msgstr ""
+msgstr "Catena"
 
 msgid "Create"
 msgstr "Crea"
@@ -129,7 +129,7 @@ msgstr ""
 "l'azione del ban sull'IP."
 
 msgid "Only letters, digits, '-' and '_' are allowed (max. 28 characters)."
-msgstr ""
+msgstr "Sono consentiti solo lettere, cifre, '-' e '_' (max 28 caratteri)."
 
 msgid "Port"
 msgstr "Porta"
@@ -152,6 +152,10 @@ msgid ""
 "chain (INPUT). Use DOCKER-USER for ports published by Docker containers. "
 "Port must then be the container port, not the host port."
 msgstr ""
+"La catena iptables a cui viene aggiunta la regola di ban. Lascia vuoto per "
+"usare la catena predefinita (INPUT). Usa DOCKER-USER per le porte pubblicate"
+" dai container Docker. In questo caso la porta deve essere quella del "
+"container, non quella dell'host."
 
 msgid ""
 "The log file to be scanned by the filter.  Leave blank to scan systemd."

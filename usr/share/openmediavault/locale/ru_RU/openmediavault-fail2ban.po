@@ -54,7 +54,7 @@ msgstr ""
 "ввода нескольких ip-адресов или масок."
 
 msgid "Chain"
-msgstr ""
+msgstr "Цепочка"
 
 msgid "Create"
 msgstr "Создать"
@@ -131,7 +131,7 @@ msgstr ""
 " на IP."
 
 msgid "Only letters, digits, '-' and '_' are allowed (max. 28 characters)."
-msgstr ""
+msgstr "Разрешены только буквы, цифры, символы «-» и «_» (макс. 28 символов)."
 
 msgid "Port"
 msgstr "Порт"
@@ -154,6 +154,10 @@ msgid ""
 "chain (INPUT). Use DOCKER-USER for ports published by Docker containers. "
 "Port must then be the container port, not the host port."
 msgstr ""
+"Цепочка iptables, в которую добавляется правило блокировки. Оставьте пустым,"
+" чтобы использовать цепочку по умолчанию (INPUT). Используйте DOCKER-USER "
+"для портов, опубликованных контейнерами Docker. В этом случае необходимо "
+"указать порт контейнера, а не порт хоста."
 
 msgid ""
 "The log file to be scanned by the filter.  Leave blank to scan systemd."

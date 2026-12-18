@@ -47,7 +47,7 @@ msgid ""
 msgstr "可以是 IP 地址、CIDR 遮罩或 DNS 主機，多個 ip 以空白隔開。"
 
 msgid "Chain"
-msgstr ""
+msgstr "鏈"
 
 msgid "Create"
 msgstr "新建"
@@ -120,7 +120,7 @@ msgid ""
 msgstr "觸發對該 IP 禁止動作的匹配次數(即計數器的值)。"
 
 msgid "Only letters, digits, '-' and '_' are allowed (max. 28 characters)."
-msgstr ""
+msgstr "只允許使用字母、數字、'-' 和 '_' (最多 28 個字元)。"
 
 msgid "Port"
 msgstr "連接埠"
@@ -141,6 +141,8 @@ msgid ""
 "chain (INPUT). Use DOCKER-USER for ports published by Docker containers. "
 "Port must then be the container port, not the host port."
 msgstr ""
+"禁止規則將被加進到的 iptables 鏈。留空則使用預設鏈  (INPUT)。對 Docker 容器發佈的連接埠，請使用 DOCKER-"
+"USER。連接埠必須是容器的連接埠，而非主機的連接埠。"
 
 msgid ""
 "The log file to be scanned by the filter.  Leave blank to scan systemd."
